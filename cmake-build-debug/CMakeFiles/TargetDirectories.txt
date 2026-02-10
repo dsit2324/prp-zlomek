@@ -1,0 +1,3 @@
+D:/zlomek-p2/cmake-build-debug/CMakeFiles/zlomek_p2.dir
+D:/zlomek-p2/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/zlomek-p2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
